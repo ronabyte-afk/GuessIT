@@ -1,0 +1,394 @@
+{
+  "logo": [
+    {
+      "id": "logo-1",
+      "image": null,
+      "imageSource": null,
+      "choices": ["Nike", "Adidas", "Puma", "Reebok"],
+      "answer": "Nike",
+      "difficulty": "easy"
+    },
+    {
+      "id": "logo-2",
+      "image": null,
+      "imageSource": null,
+      "choices": ["Apple", "Samsung", "Sony", "Nokia"],
+      "answer": "Apple",
+      "difficulty": "easy"
+    },
+    {
+      "id": "logo-3",
+      "image": null,
+      "imageSource": null,
+      "choices": ["McDonald's", "Burger King", "Wendy's", "KFC"],
+      "answer": "McDonald's",
+      "difficulty": "easy"
+    },
+    {
+      "id": "logo-4",
+      "image": null,
+      "imageSource": null,
+      "choices": ["Spotify", "Apple Music", "SoundCloud", "Tidal"],
+      "answer": "Spotify",
+      "difficulty": "medium"
+    },
+    {
+      "id": "logo-5",
+      "image": null,
+      "imageSource": null,
+      "choices": ["Tesla", "Ford", "BMW", "Toyota"],
+      "answer": "Tesla",
+      "difficulty": "medium"
+    },
+    {
+      "id": "logo-6",
+      "image": null,
+      "imageSource": null,
+      "choices": ["Instagram", "Snapchat", "TikTok", "Twitter"],
+      "answer": "Instagram",
+      "difficulty": "easy"
+    },
+    {
+      "id": "logo-7",
+      "image": null,
+      "imageSource": null,
+      "choices": ["Starbucks", "Costa", "Dunkin'", "Peet's"],
+      "answer": "Starbucks",
+      "difficulty": "easy"
+    },
+    {
+      "id": "logo-8",
+      "image": null,
+      "imageSource": null,
+      "choices": ["PlayStation", "Xbox", "Nintendo", "Sega"],
+      "answer": "PlayStation",
+      "difficulty": "medium"
+    },
+    {
+      "id": "logo-9",
+      "image": null,
+      "imageSource": null,
+      "choices": ["Ferrari", "Lamborghini", "Porsche", "Bugatti"],
+      "answer": "Ferrari",
+      "difficulty": "hard"
+    },
+    {
+      "id": "logo-10",
+      "image": null,
+      "imageSource": null,
+      "choices": ["Discord", "Slack", "Zoom", "Teams"],
+      "answer": "Discord",
+      "difficulty": "medium"
+    },
+    {
+      "id": "logo-11",
+      "image": null,
+      "imageSource": null,
+      "choices": ["YouTube", "Vimeo", "Dailymotion", "Twitch"],
+      "answer": "YouTube",
+      "difficulty": "easy"
+    },
+    {
+      "id": "logo-12",
+      "image": null,
+      "imageSource": null,
+      "choices": ["Gucci", "Prada", "Louis Vuitton", "Chanel"],
+      "answer": "Gucci",
+      "difficulty": "hard"
+    }
+  ],
+  "flag": [
+    {
+      "id": "flag-1",
+      "image": null,
+      "imageSource": { "api": "flag", "query": "Japan" },
+      "choices": ["Japan", "China", "South Korea", "Thailand"],
+      "answer": "Japan",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag-2",
+      "image": null,
+      "imageSource": { "api": "flag", "query": "France" },
+      "choices": ["France", "Italy", "Germany", "Spain"],
+      "answer": "France",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag-3",
+      "image": null,
+      "imageSource": { "api": "flag", "query": "United States" },
+      "choices": ["United States", "United Kingdom", "Australia", "Canada"],
+      "answer": "United States",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag-4",
+      "image": null,
+      "imageSource": { "api": "flag", "query": "Brazil" },
+      "choices": ["Brazil", "Argentina", "Colombia", "Chile"],
+      "answer": "Brazil",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag-5",
+      "image": null,
+      "imageSource": { "api": "flag", "query": "Nigeria" },
+      "choices": ["Nigeria", "South Africa", "Kenya", "Egypt"],
+      "answer": "Nigeria",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag-6",
+      "image": null,
+      "imageSource": { "api": "flag", "query": "India" },
+      "choices": ["India", "Pakistan", "Bangladesh", "Sri Lanka"],
+      "answer": "India",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag-7",
+      "image": null,
+      "imageSource": { "api": "flag", "query": "Sweden" },
+      "choices": ["Sweden", "Norway", "Finland", "Denmark"],
+      "answer": "Sweden",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag-8",
+      "image": null,
+      "imageSource": { "api": "flag", "query": "Turkey" },
+      "choices": ["Turkey", "Greece", "Iran", "Iraq"],
+      "answer": "Turkey",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag-9",
+      "image": null,
+      "imageSource": { "api": "flag", "query": "Mexico" },
+      "choices": ["Mexico", "Spain", "Portugal", "Colombia"],
+      "answer": "Mexico",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag-10",
+      "image": null,
+      "imageSource": { "api": "flag", "query": "Switzerland" },
+      "choices": ["Switzerland", "Austria", "Belgium", "Netherlands"],
+      "answer": "Switzerland",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag-11",
+      "image": null,
+      "imageSource": { "api": "flag", "query": "Thailand" },
+      "choices": ["Thailand", "Vietnam", "Philippines", "Indonesia"],
+      "answer": "Thailand",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag-12",
+      "image": null,
+      "imageSource": { "api": "flag", "query": "Iceland" },
+      "choices": ["Iceland", "Ireland", "Norway", "New Zealand"],
+      "answer": "Iceland",
+      "difficulty": "hard"
+    }
+  ],
+  "country": [
+    {
+      "id": "country-1",
+      "image": null,
+      "imageSource": { "api": "country", "query": "Nepal" },
+      "choices": ["Mount Everest", "K2", "Kangchenjunga", "Lhotse"],
+      "answer": "Mount Everest",
+      "difficulty": "easy"
+    },
+    {
+      "id": "country-2",
+      "image": null,
+      "imageSource": { "api": "country", "query": "France" },
+      "choices": ["Eiffel Tower", "Big Ben", "Colosseum", "Statue of Liberty"],
+      "answer": "Eiffel Tower",
+      "difficulty": "easy"
+    },
+    {
+      "id": "country-3",
+      "image": null,
+      "imageSource": { "api": "country", "query": "China" },
+      "choices": ["Great Wall of China", "Hadrian's Wall", "Berlin Wall", "Wall of Jericho"],
+      "answer": "Great Wall of China",
+      "difficulty": "easy"
+    },
+    {
+      "id": "country-4",
+      "image": null,
+      "imageSource": { "api": "country", "query": "Egypt" },
+      "choices": ["Egypt", "Greece", "Italy", "Mexico"],
+      "answer": "Egypt",
+      "difficulty": "easy"
+    },
+    {
+      "id": "country-5",
+      "image": null,
+      "imageSource": { "api": "country", "query": "Australia" },
+      "choices": ["Australia", "Brazil", "United States", "Russia"],
+      "answer": "Australia",
+      "difficulty": "easy"
+    },
+    {
+      "id": "country-6",
+      "image": null,
+      "imageSource": { "api": "country", "query": "Japan" },
+      "choices": ["Japan", "China", "South Korea", "Vietnam"],
+      "answer": "Japan",
+      "difficulty": "medium"
+    },
+    {
+      "id": "country-7",
+      "image": null,
+      "imageSource": { "api": "country", "query": "India" },
+      "choices": ["Taj Mahal", "Angkor Wat", "Petra", "Machu Picchu"],
+      "answer": "Taj Mahal",
+      "difficulty": "medium"
+    },
+    {
+      "id": "country-8",
+      "image": null,
+      "imageSource": { "api": "country", "query": "Italy" },
+      "choices": ["Italy", "Greece", "Spain", "Turkey"],
+      "answer": "Italy",
+      "difficulty": "medium"
+    },
+    {
+      "id": "country-9",
+      "image": null,
+      "imageSource": { "api": "country", "query": "Brazil" },
+      "choices": ["Brazil", "Argentina", "Peru", "Colombia"],
+      "answer": "Brazil",
+      "difficulty": "medium"
+    },
+    {
+      "id": "country-10",
+      "image": null,
+      "imageSource": { "api": "country", "query": "Iceland" },
+      "choices": ["Iceland", "Switzerland", "New Zealand", "Norway"],
+      "answer": "Iceland",
+      "difficulty": "hard"
+    },
+    {
+      "id": "country-11",
+      "image": null,
+      "imageSource": { "api": "country", "query": "Greece" },
+      "choices": ["Santorini", "Bali", "Maldives", "Fiji"],
+      "answer": "Santorini",
+      "difficulty": "hard"
+    },
+    {
+      "id": "country-12",
+      "image": null,
+      "imageSource": { "api": "country", "query": "Canada" },
+      "choices": ["Canada", "United States", "Norway", "Finland"],
+      "answer": "Canada",
+      "difficulty": "medium"
+    }
+  ],
+  "animal": [
+    {
+      "id": "animal-1",
+      "image": null,
+      "imageSource": { "api": "dog", "query": "" },
+      "choices": ["Poodle", "Bulldog", "Beagle", "Pomeranian"],
+      "answer": "Poodle",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animal-2",
+      "image": null,
+      "imageSource": { "api": "cat", "query": "" },
+      "choices": ["Persian", "Siamese", "Maine Coon", "Ragdoll"],
+      "answer": "Persian",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animal-3",
+      "image": null,
+      "imageSource": { "api": "dog", "query": "husky" },
+      "choices": ["Husky", "Wolf", "Shiba Inu", "Samoyed"],
+      "answer": "Husky",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animal-4",
+      "image": null,
+      "imageSource": { "api": "cat", "query": "" },
+      "choices": ["Bengal", "Siamese", "Sphynx", "Abyssinian"],
+      "answer": "Bengal",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animal-5",
+      "image": null,
+      "imageSource": { "api": "dog", "query": "retriever" },
+      "choices": ["Labrador", "Golden Retriever", "German Shepherd", "Border Collie"],
+      "answer": "Labrador",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animal-6",
+      "image": null,
+      "imageSource": { "api": "cat", "query": "" },
+      "choices": ["Burmese", "Russian Blue", "British Shorthair", "Scottish Fold"],
+      "answer": "Burmese",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animal-7",
+      "image": null,
+      "imageSource": { "api": "dog", "query": "pug" },
+      "choices": ["Pug", "French Bulldog", "Chihuahua", "Maltese"],
+      "answer": "Pug",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animal-8",
+      "image": null,
+      "imageSource": { "api": "cat", "query": "" },
+      "choices": ["Birman", "Somali", "Tonkinese", "Havana Brown"],
+      "answer": "Birman",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animal-9",
+      "image": null,
+      "imageSource": { "api": "dog", "query": "dalmatian" },
+      "choices": ["Dalmatian", "Boxer", "Weimaraner", "Pointer"],
+      "answer": "Dalmatian",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animal-10",
+      "image": null,
+      "imageSource": { "api": "cat", "query": "" },
+      "choices": ["Oriental", "Exotic Shorthair", "Balinese", "Chartreux"],
+      "answer": "Oriental",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animal-11",
+      "image": null,
+      "imageSource": { "api": "dog", "query": "collie" },
+      "choices": ["Border Collie", "Shetland Sheepdog", "Australian Shepherd", "Pembroke Welsh Corgi"],
+      "answer": "Border Collie",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animal-12",
+      "image": null,
+      "imageSource": { "api": "cat", "query": "" },
+      "choices": ["LaPerm", "Singapura", "Cornish Rex", "Devon Rex"],
+      "answer": "LaPerm",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --color-primary: #6366f1;
+  --color-primary-hover: #4f46e5;
+  --color-bg: #f0e6d3;
+  --color-surface: #faf3e6;
+  --color-text: #2d1b00;
+  --color-text-muted: #7a6540;
+  --color-border: #c4a870;
+  --color-correct: #22c55e;
+  --color-wrong: #ef4444;
+  --color-warning: #f59e0b;
+}
+
+.dark {
+  --color-primary: #a78bfa;
+  --color-primary-hover: #8b5cf6;
+  --color-bg: #0a0a1a;
+  --color-surface: #141428;
+  --color-text: #e0d4ff;
+  --color-text-muted: #8b7db8;
+  --color-border: #2a2548;
+  --color-correct: #22c55e;
+  --color-wrong: #ef4444;
+  --color-warning: #f59e0b;
+}
+
+* {
+  image-rendering: pixelated;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'Press Start 2P', monospace;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.pixel-border {
+  border: 3px solid var(--color-border);
+  box-shadow:
+    3px 3px 0 var(--color-border),
+    -1px -1px 0 var(--color-border);
+}
+
+.pixel-border-primary {
+  border: 3px solid var(--color-primary);
+  box-shadow:
+    3px 3px 0 var(--color-primary),
+    -1px -1px 0 var(--color-primary);
+}
+
+.pixel-btn {
+  border: 3px solid transparent;
+  box-shadow:
+    3px 3px 0 rgba(0, 0, 0, 0.3);
+  transition: all 0.1s;
+  image-rendering: pixelated;
+}
+
+.pixel-btn:active:not(:disabled) {
+  transform: translate(3px, 3px);
+  box-shadow: none;
+}
+
+/* ---- ANIMATIONS ---- */
+
+@keyframes pixel-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pixel-slide-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pixel-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes pixel-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-4px); }
+  40% { transform: translateX(4px); }
+  60% { transform: translateX(-3px); }
+  80% { transform: translateX(3px); }
+}
+
+@keyframes pixel-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+@keyframes score-pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.4); }
+  100% { transform: scale(1); }
+}
+
+@keyframes flash-green {
+  0% { background-color: rgba(34, 197, 94, 0.3); }
+  100% { background-color: transparent; }
+}
+
+@keyframes flash-red {
+  0% { background-color: rgba(239, 68, 68, 0.3); }
+  100% { background-color: transparent; }
+}
+
+@keyframes glow-pulse {
+  0%, 100% { box-shadow: 0 0 8px var(--color-primary); }
+  50% { box-shadow: 0 0 20px var(--color-primary); }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@keyframes marquee {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.anim-fade-in { animation: pixel-fade-in 0.3s ease-out both; }
+.anim-slide-up { animation: pixel-slide-up 0.4s ease-out both; }
+.anim-bounce { animation: pixel-bounce 0.4s ease-out; }
+.anim-shake { animation: pixel-shake 0.4s ease-out; }
+.anim-pulse-slow { animation: pixel-pulse 1.5s ease-in-out infinite; }
+.anim-score-pop { animation: score-pop 0.3s ease-out; }
+.anim-flash-green { animation: flash-green 0.5s ease-out; }
+.anim-flash-red { animation: flash-red 0.5s ease-out; }
+.anim-glow { animation: glow-pulse 2s ease-in-out infinite; }
+.anim-blink { animation: blink 1s step-end infinite; }
+
+.stagger-1 { animation-delay: 0.05s; }
+.stagger-2 { animation-delay: 0.1s; }
+.stagger-3 { animation-delay: 0.15s; }
+.stagger-4 { animation-delay: 0.2s; }
+.stagger-5 { animation-delay: 0.25s; }
+.stagger-6 { animation-delay: 0.3s; }
+
+/* Page transition wrapper */
+.page-enter {
+  animation: pixel-fade-in 0.25s ease-out both;
+}
+
+/* Scrollbar pixel style */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border: 2px solid var(--color-bg);
+}
